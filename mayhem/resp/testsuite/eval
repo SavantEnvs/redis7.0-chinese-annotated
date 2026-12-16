@@ -1,0 +1,11 @@
+*5
+$4
+EVAL
+$81
+return {redis.call('set',KEYS[1],ARGV[1]), cjson.encode({1,2}), cmsgpack.pack(1)}
+$1
+1
+$1
+k
+$1
+v

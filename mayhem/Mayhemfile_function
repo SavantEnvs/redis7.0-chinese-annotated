@@ -1,0 +1,9 @@
+project: savantenvs/redis7.0-chinese-annotated
+target: function
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/function/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_function
+    libfuzzer: true
+    timeout: 10

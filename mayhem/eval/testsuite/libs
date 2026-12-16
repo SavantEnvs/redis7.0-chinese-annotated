@@ -1,0 +1,1 @@
+local t = cjson.decode('[1,2,{"a":3}]'); local p = cmsgpack.pack(t); return {cjson.encode(cmsgpack.unpack(p)), struct.pack('>I2',7), bit.band(5,3)}

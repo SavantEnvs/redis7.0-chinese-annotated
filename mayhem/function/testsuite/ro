@@ -1,0 +1,2 @@
+#!lua name=ro
+redis.register_function{function_name='f', callback=function(keys, args) return redis.call('get', keys[1]) end, flags={'no-writes','allow-stale'}, description='d'}

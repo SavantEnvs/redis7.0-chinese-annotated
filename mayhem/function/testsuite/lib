@@ -1,0 +1,3 @@
+#!lua name=lib
+redis.register_function('f', function(keys, args) return redis.call('set', keys[1], args[1]) end)
+redis.register_function{function_name='g', callback=function(k,a) return #a end, flags={'no-writes'}}

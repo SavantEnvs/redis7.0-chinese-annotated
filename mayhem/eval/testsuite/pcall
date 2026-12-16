@@ -1,0 +1,1 @@
+local ok = redis.pcall('incr', KEYS[1]); redis.call('rpush', KEYS[1]..'l', ARGV[1], ARGV[2]); return redis.call('lrange', KEYS[1]..'l', 0, -1)

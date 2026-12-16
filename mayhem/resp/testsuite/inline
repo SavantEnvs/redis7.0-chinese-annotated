@@ -1,0 +1,4 @@
+PING
+SET x "a b\x00c"
+GET x
+ECHO hi
